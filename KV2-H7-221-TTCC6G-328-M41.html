@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta http-equiv="x-dns-prefetch-control" content="off">
+<meta name="viewport" content="width=device-width">
+<title>Report to the Cabal — the Sub-Hab Nine allotment (Creel)</title>
+<style>
+body{max-width:46rem;margin:2rem auto;padding:0 1rem;font:16px/1.6 system-ui,sans-serif;color:#1f1e1d;background:#fff;overflow-wrap:break-word}
+p,h1,h2,h3,h4,h5,h6,li,td,th,figcaption{unicode-bidi:plaintext}
+h1,h2,h3,h4,h5,h6{line-height:1.3}
+img{max-width:100%;height:auto}
+.crop{display:inline-block;position:relative;overflow:hidden;max-width:100%}
+.crop img{position:absolute;max-width:none}
+figure{margin:1.5rem 0}
+figcaption{color:#5e5d59;font-size:.875rem}
+[data-align=center]{display:block;margin-inline:auto;text-align:center}
+[data-align=right]{display:block;margin-left:auto;text-align:right}
+table{border-collapse:collapse;margin:1rem 0}
+th,td{border:1px solid #d1cfc5;padding:.4rem .6rem;vertical-align:top}
+th{background:#f5f4ed;text-align:start}
+table[data-door-borders] :is(th,td){border-width:0}
+table[data-door-borders=horizontal] :is(th,td){border-block-width:1px}
+pre,code{font-family:ui-monospace,monospace;font-size:.875em;background:#f5f4ed}
+pre{padding:1rem;white-space:pre-wrap}
+pre code{font-size:inherit}
+blockquote{margin-inline:0;padding-inline-start:1rem;border-inline-start:3px solid #d1cfc5}
+blockquote[data-callout]{position:relative;padding:10px 16px 10px 44px;border:0;border-radius:12px;background:14px 13px/20px no-repeat;color:#1f1e1d;color-scheme:light;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+blockquote[data-callout=info]{background-color:#e5effb;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%231757ac' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.376'/%3E%3Ccircle cx='10' cy='6.5' r='.375' fill='%231757ac'/%3E%3Cpath d='M10 9.63V13.38'/%3E%3C/svg%3E")}
+blockquote[data-callout=success]{background-color:#def2e0;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23006c10' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='10' cy='10' r='7.375'/%3E%3Cpath d='M6.75 10.375L9.25 13.125L13.25 7.375'/%3E%3C/svg%3E")}
+blockquote[data-callout=warning]{background-color:#fef6e3;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23794c02' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15.958 11.5L12.727 6.24C11.824 4.77 11.373 4.04 10.794 3.79C10.287 3.57 9.713 3.57 9.206 3.79C8.627 4.04 8.176 4.77 7.273 6.24L4.042 11.5C3.063 13.09 2.574 13.89 2.63 14.55C2.679 15.12 2.972 15.64 3.434 15.98C3.964 16.38 4.899 16.38 6.769 16.38L13.231 16.38C15.101 16.38 16.036 16.38 16.566 15.98C17.028 15.64 17.321 15.12 17.37 14.55C17.426 13.89 16.937 13.09 15.958 11.5ZM10 7.62V10.38'/%3E%3Ccircle cx='10' cy='13' r='.375' fill='%23794c02'/%3E%3C/svg%3E")}
+.callout-lead{position:absolute;left:14px;opacity:0}
+blockquote[data-callout]>:first-child{margin-top:0}
+blockquote[data-callout]>:last-child{margin-bottom:0}
+li>p{margin:.25rem 0}
+li[data-checked]{list-style:none}
+li[data-checked]>:is(p,h1,h2,h3,h4,h5,h6):first-child{display:inline}
+mark{background:#fde5b4}
+mark[data-color=green]{background:#c7eac5}
+mark[data-color=blue]{background:#cfe2f9}
+mark[data-color=pink]{background:#f7d3e0}
+mark[data-color=purple]{background:#e0dcf8}
+mark[data-color=grey]{background:#e1e1de}
+mark[data-color=red]{background:#f9bebe}
+mark[data-color=orange]{background:#f7d9ca}
+mark[data-color=teal]{background:#bfeee5}
+[data-bg-deep]{color-scheme:dark;color:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+[data-bg-deep] a[href]{color:light-dark(#00e,#9dc8f7)}
+[data-bg-deep] code{background:#fff3;background:light-dark(#f5f4ed,#fff3)}
+a mark[data-bg-deep]{text-decoration:underline}
+[data-bg-deep] figcaption{color:inherit}
+[data-bg-deep] :is(pre,:is(mark,th,[data-bg]):not([data-bg-deep])){color-scheme:light;color:#1f1e1d}
+[data-text-color=red]{color:#a42528;color:light-dark(#a42528,#f17778)}
+[data-text-color=yellow]{color:#895902;color:light-dark(#895902,#e49c06)}
+[data-text-color=green]{color:#006c10;color:light-dark(#006c10,#53c556)}
+[data-text-color=teal]{color:#006674;color:light-dark(#006674,#00c2c9)}
+[data-text-color=purple]{color:#5437b8;color:light-dark(#5437b8,#a89af0)}
+[data-text-color=grey]{color:#5e5e5e;color:light-dark(#5e5e5e,#a4a4a4)}
+[data-text-color=orange]{color:#90370f;color:light-dark(#90370f,#f18a59)}
+[data-text-color=pink]{color:#902552;color:light-dark(#902552,#ee7fac)}
+@supports not (color:light-dark(#000,#fff)){[data-bg-deep] [data-text-color]{color:inherit}}
+[data-door-font=sans]{font-family:system-ui}
+[data-door-font=serif]{font-family:Georgia}
+[data-door-font=mono]{font-family:ui-monospace}
+[data-door-font=arial]{font-family:Arial}
+[data-door-font=courier]{font-family:Courier New}
+[data-door-font=georgia]{font-family:Georgia}
+[data-door-font=helvetica]{font-family:Helvetica}
+[data-door-font=times]{font-family:Times New Roman}
+[data-door-font=verdana]{font-family:Verdana}
+</style>
+</head>
+<body>
+<h1 id="report-to-the-cabal">REPORT TO THE CABAL</h1>
+<p><strong>ORDO HERETICUS — CONCLAVE CALIXIS</strong></p>
+<p><strong>A report concerning the misallocation of tithe-provision to Sub-Hab District Nine, Hive Sibellus, and the conduct of Ordinate Senioris Absalom Creel of the Bureau of Provision and Allotment</strong></p>
+<p><strong>Case reference:</strong> HX-816-0019. Supersedes provisional notice HX-816-0019/P of 1 094 816.M41.</p>
+<p><strong>Classification:</strong> HUE GREY — for the attention of the Cabal and its seconded staff. Not to be removed from the Lantern reading room. Page 1 of this report must be signed out and signed back in.</p>
+<p><strong>Submitted by:</strong> Inquisitor Hesper Vaal, Ordo Hereticus.</p>
+<p><strong>Prepared by:</strong> Interrogator Cassia Drenn, with Scribe-Notary Fell Abernathy (transcription) and servitor AB-3 (collation, cross-reference and page numbering).</p>
+<h2 id="transmittal">Transmittal</h2>
+<p>To the Honoured Members of the Cabal, greetings in the name of the Emperor, who sees every ledger.</p>
+<p>I submit herewith my report on the matter of Sub-Hab District Nine. I regret that it concerns no daemon, no witch and no xenos. It concerns a man of the Administratum who allotted the Emperor&#39;s rations to twelve thousand and six of His subjects who had been dead for some years, and who sold those rations to the gangs of the lower hive.</p>
+<p>The accused was not a heretic in any doctrinal sense. He held no forbidden belief, kept no forbidden book and made no pact. He was greedy and he was careless. The Cabal will find in Part F that theft from the Emperor&#39;s tithe is heresy whatever its motive, and that the sentence was carried out on 1 151 816.M41.</p>
+<p>I have set out the investigation in full, as standing orders of the Conclave require. Some members of the Cabal may find Parts B and C tedious. I can only say that they were more tedious to conduct.</p>
+<p>Hesper Vaal, Inquisitor.</p>
+<p>Before me — Fell Abernathy, Scribe-Notary, Ordo Hereticus, Seal 4471.</p>
+<h2 id="explanatory-note">Explanatory note</h2>
+<p>N.1 Persons who gave evidence are named where they hold Imperial office and where naming them does them no harm. Others are given a cipher of the form W-1, W-2 and so on, in the order in which they were first examined. The key to the ciphers is held in the Lantern vault, drawer 12, and may be consulted by members of the Cabal on application to the Notary.</p>
+<p>N.2 Dates are given in the Imperial form (check number, day of the year, year, millennium). Where a date was recorded in a source document in another form, that form is given in a footnote.</p>
+<p>N.3 A &quot;ration-brick&quot; is the standard Munitorum-pattern provision unit of compressed grain-and-protein paste, 400 grams, sufficient for one adult for one day at the Sibellus underhive scale. A &quot;water chit&quot; is a token redeemable for four litres of reclaimed water at a district cistern.</p>
+<p>N.4 Paragraphs are numbered within each Part. Footnotes refer to documents held in the evidence register (Annex 2).</p>
+<h2 id="contents">Contents</h2>
+<p>Part A — Origin of the matter</p>
+<p>Part B — Preliminary enquiries</p>
+<p>Part C — Intelligence gathering in the lower hive</p>
+<p>Part D — Depositions of witnesses</p>
+<p>Part E — Audiences of the accused</p>
+<p>Part F — Accusation, qualification, sentence and execution</p>
+<p>Part G — Findings, losses and recommendations</p>
+<p>Annex 1 — Chronology</p>
+<p>Annex 2 — Register of evidence</p>
+<p>Annex 3 — Glossary</p>
+<h2 id="part-a-origin-of-the-matter">Part A — Origin of the matter</h2>
+<p>A.1 The matter came to the Ordo&#39;s notice through a routine query raised by a junior clerk of the Bureau of Provision and Allotment, Hive Sibellus, and copied to this Ordo by an informant in the Bureau&#39;s correspondence office.</p>
+<p>A.2 The clerk was Clerk-Minoris Petronella Vash, aged 23, of the Bureau&#39;s Reconciliation Section, Desk 41. She had held that post for one year and seven months. Her duties were to compare the quarterly ration allotments issued to each district of the lower hive against the quarterly returns of the district cisterns, and to raise a query where the two did not agree within the tolerance set by Bureau Standing Order 88, which is one part in twenty.</p>
+<p>A.3 The reasoning behind Standing Order 88 is that every living subject draws water. A district whose ration allotment rises should show a matching rise in water chits redeemed. A district whose water use does not rise with its rations is either suffering a cistern fault or is being allotted rations for persons who do not drink.</p>
+<p>A.4 On 2 288 815.M41 Clerk-Minoris Vash completed her reconciliation of the third quarter of 815.M41 for Sub-Hab District Nine. She found that the district&#39;s ration allotment had risen by 44 parts in a hundred over the preceding four years, while its redemption of water chits had risen by only 9 parts in a hundred over the same period.<sup>1</sup> The discrepancy exceeded the tolerance of Standing Order 88 by a factor of about seven.</p>
+<p>A.5 Clerk-Minoris Vash checked the cistern returns for faults. The cistern-wardens of Sub-Hab Nine had reported no faults, no closures and no contamination in the period. She checked whether the district had been resettled or enlarged. It had not. She then checked her own arithmetic twice, the second time with the assistance of the section&#39;s calculation servitor, which was at that time awaiting repair to its left manipulator and was slow.</p>
+<p>A.6 On 2 291 815.M41 Clerk-Minoris Vash raised a Form 12-Q (Query of Unreconciled Allotment) in the proper manner. She addressed it, as the Form requires, to the Ordinate responsible for allotment to the district concerned. For Sub-Hab Nine that Ordinate was Ordinate Senioris Absalom Creel. The Form was placed in the outgoing tray of the Reconciliation Section at the close of the shift and collected by the correspondence office the following morning.</p>
+<p>A.7 The correspondence office of the Bureau sorts some nine thousand items of internal post each day. Among its sorting-clerks is a person who has for six years supplied information to this Ordo. That person is referred to in this report as W-2.</p>
+<p>A.8 W-2 holds a standing instruction from my predecessor at this station, renewed by me on taking up the station, to make a copy of any Bureau correspondence that touches on provision to the lower hive. The instruction arose from an earlier enquiry, now closed, into the smuggling of medicae supplies. It was not withdrawn when that enquiry closed, through an oversight of this office. I note that the oversight proved useful.</p>
+<p>A.9 W-2 copied the Form 12-Q by hand on 3 292 815.M41. W-2 did not consider it of interest and placed the copy in the weekly bundle in the ordinary way.</p>
+<p>A.10 On 3 294 815.M41 W-2 sorted the returned Form, which came back from the office of Ordinate Creel marked &quot;RESOLVED — CLERICAL ERROR, NO ACTION&quot; under Creel&#39;s personal seal. W-2 noted that the Form had been resolved in two days. W-2 states that the average time for resolution of a Form 12-Q in the Bureau is 140 days, and that W-2 had never before seen one resolved by an Ordinate Senioris in person.<sup>2</sup> W-2 added a note to the weekly bundle to that effect.</p>
+<p>A.11 The weekly bundle was left at the agreed place, a votive box in the side chapel of the Shrine of the Emperor&#39;s Accounting, Tier 40, on 6 298 815.M41. It was collected by Interrogator Drenn on 6 299 815.M41 and read by me on 5 300 815.M41, together with eleven other items of no consequence.</p>
+<p>A.12 I opened a provisional file the same day. My reasons were three. First, a senior officer had closed a junior&#39;s query on a matter of rations to the underhive within two days, which suggested he had an interest in its closing. Second, the discrepancy was very large. Third, Clerk-Minoris Vash had done her work correctly, and I wished to know why it had been set aside.</p>
+<h2 id="part-b-preliminary-enquiries">Part B — Preliminary enquiries</h2>
+<p>B.1 The preliminary enquiries ran from 5 300 815.M41 to 4 012 816.M41. Their purpose was to establish whether the discrepancy found by Clerk-Minoris Vash was real, how large it was, and who had caused it, without alerting the Bureau.</p>
+<p>B.2 Interrogator Drenn entered the Bureau on 1 305 815.M41 under the cover of an Auditor-Itinerant of the Ecclesiarchal Tithe Review, a body which does exist and whose auditors are disliked and therefore avoided. Her credentials were prepared by the Conclave&#39;s documents office in four days, which is two days longer than its published standard.</p>
+<p>B.3 The Interrogator requested, in the name of the Tithe Review, the census roll of Sub-Hab District Nine for the year 815.M41. The roll was produced after nine days and the payment of the usual consideration to the archive keeper. It recorded 31,412 living residents.</p>
+<p>B.4 The census roll is kept by the Bureau of Provision and Allotment. The record of the dead in the lower hive is kept by a different body, the Bureau of Reclamation, which receives the bodies collected by the district corpse-carts and renders them at the Tier 12 manufactory. The two Bureaus occupy the same building, on different floors. AB-3 found no record that they had compared their rolls at any time in the last ninety years.</p>
+<p>B.5 Interrogator Drenn obtained the Reclamation receipts for Sub-Hab Nine for the years 800 to 815.M41 by the simpler means of asking for them. The Bureau of Reclamation keeps its receipts in good order and was pleased to be asked.</p>
+<p>B.6 AB-3 compared the census roll with the Reclamation receipts over eleven days. It found 9,840 persons who appeared on both. In each case the receipt recorded the person&#39;s body as received and rendered on a date earlier than the most recent renewal of that person&#39;s census entry.<sup>3</sup> Put simply, the Bureau of Reclamation had rendered 9,840 people whom the Bureau of Provision continued to feed.</p>
+<p>B.7 AB-3 found a further 2,166 persons on the census roll whose recorded dwelling was Hab-Stack Kappa-9. Hab-Stack Kappa-9 collapsed on 3 140 798.M41 and was cleared and sealed. It has had no residents for seventeen years. None of the 2,166 appears on the Reclamation receipts. Their fate is not known. It is not material to this report, since in either case they were not eating.</p>
+<p>B.8 The total of persons on the census roll of Sub-Hab Nine who were dead, absent or unaccounted for was therefore 12,006. Each drew one ration-brick and one water chit a day.</p>
+<p>B.9 A census entry in the lower hive lapses unless renewed every three years by a Form 7-C (Attestation of Continued Residence). The Form must be signed by the district warden and countersigned by the Ordinate responsible for allotment to the district. Interrogator Drenn examined the Forms 7-C for the 12,006 entries. They were found in a single cabinet in the Bureau&#39;s lower archive, in good order and correctly filed.</p>
+<p>B.10 Of the 12,006 Forms 7-C, 11,987 were countersigned under the seal of Ordinate Senioris Absalom Creel. The remaining 19 were countersigned under the seal of his deputy, Ordinate Minoris Tobiah Rusk. The Bureau&#39;s seal register shows that Ordinate Rusk was on pilgrimage leave to the Shrine of St. Drusus throughout the period in which those 19 Forms were sealed, and that his seal was held in Ordinate Creel&#39;s office during his absence.<sup>4</sup></p>
+<p>B.11 The warden&#39;s signature on all 12,006 Forms was that of Warden Hiram Toll of Sub-Hab Nine. Warden Toll died on 2 077 811.M41. 4,410 of the Forms bear his signature with a date after his death. The handwriting is the same on all 12,006, and is not Warden Toll&#39;s, whose exemplars on earlier Forms show a different slope and a habit of omitting the final letter of his surname.</p>
+<p>B.12 Among the 12,006 entries AB-3 also noted the following, which I record because the Cabal will wish to judge the care with which the scheme was managed. One entry gave the resident&#39;s age as 211 years and was renewed twice without remark. Fourteen entries gave as their dwelling a ventilation shaft. Forty-one entries were duplicates of one another, so that the same dead man was fed twice. One entry was for a dog.</p>
+<p>B.13 On 2 004 816.M41 the Bureau&#39;s own Audit Section was found to have examined Sub-Hab Nine in 813.M41 and passed it. The Audit Section samples one Form in five hundred. Its sample of 64 Forms for Sub-Hab Nine contained none of the 12,006. The Audit Section&#39;s sample was drawn by Ordinate Creel&#39;s office.</p>
+<p>B.14 By 4 012 816.M41 I was satisfied that the discrepancy was real, that it ran to 12,006 false entries, and that Ordinate Senioris Creel had sealed them. I directed that the enquiry proceed to its second stage, to establish where the rations went.</p>
+<h2 id="part-c-intelligence-gathering-in-the-lower-hive">Part C — Intelligence gathering in the lower hive</h2>
+<p>C.1 The second stage ran from 4 012 816.M41 to 7 088 816.M41, a period of about eleven weeks. Its purpose was to follow the 12,006 daily rations from the Bureau&#39;s ledger to the persons who in fact received them, and to follow any payment from those persons back to Ordinate Creel.</p>
+<p>C.2 Rations for Sub-Hab Nine are carried by Munitorum cargo-lift from the Tier 60 depot to Dole Station Nine, a distribution hall on the district&#39;s upper concourse. The lift runs once every four days. It does not run on the Feast of the Emperor&#39;s Ascension or on days of lift maintenance, of which there were three in the period. The dole-master of Station Nine signs for each consignment and issues rations against census tokens.</p>
+<p>C.3 I placed two acolytes in Sub-Hab Nine under cover as cistern labourers: Acolyte Merrow and Acolyte Dask. They took up lodgings in a hab-room on Concourse Street East on 5 015 816.M41. Their rent was eleven thrones a week, which is above the district rate, and their landlady remarked on it. Servo-skull PX-2 was placed in the roof-space of Dole Station Nine on 7 018 816.M41 for pict-capture of the loading bay.</p>
+<p>C.4 The acolytes and PX-2 observed eighteen consecutive lift arrivals. On each occasion the dole-master issued rations to the living population of the district over the following two shifts. On the evening of the second shift, after the doors of the hall were closed, three hauler-sleds entered by the loading bay and removed the remaining pallets. The average load removed was 48,000 ration-bricks and 48,000 water chits, which is the four-day allotment for 12,000 persons.<sup>5</sup></p>
+<p>C.5 The sleds bore no markings. PX-2 pict-captured their drivers on all eighteen occasions. The same seven drivers recur. Acolyte Merrow identified five of them in the district&#39;s drinking-halls as members of the gang known as the Brass Sixes, which controls the cargo routes between Sub-Hab Nine and the Sump markets.</p>
+<p>C.6 PX-2 lost power on 2 041 816.M41 owing to a fault in its suspensor cell and recorded nothing on that occasion. The acolytes&#39; notes for that night record that the sleds came as usual. A replacement cell was requisitioned from the Lantern stores and fitted on 4 043 816.M41.</p>
+<p>C.7 Acolyte Dask followed the sleds on four occasions. On each occasion they went to a warehouse in the Sump market at grid reference S-14. The rations were there broken down into small lots and sold to stall-holders, to other gangs, and to a congregation of the Gutter Saints. The ration-bricks were sold at about one throne for each forty bricks. The water chits were sold at a higher rate, since water in the Sump is scarce. The Sump cisterns accept chits issued to any district and record them in their own returns, so the chits sold from Sub-Hab Nine never appeared in that district&#39;s returns.</p>
+<p>C.8 Acolyte Dask contracted a lung complaint from the Sump air on 1 050 816.M41 and was withdrawn for nine days. Acolyte Merrow continued alone. I record this because the Cabal has previously asked that acolyte sickness be reported.</p>
+<p>C.9 The payment to Ordinate Creel was found by following the gang&#39;s courier. Once in each thirty days a youth of the Brass Sixes, here W-6, carried a sealed tithe-satchel of the Bureau&#39;s own pattern from S-14 to the upper spire. He was admitted to the Spire by a service gate on the strength of a Bureau messenger&#39;s pass. The pass was genuine and had been issued by the office of Ordinate Creel.</p>
+<p>C.10 W-6 delivered the satchel to the hab-steward of Ordinate Creel&#39;s apartment, here W-7, at the Tier 88 residential block known as Gallant Court. Interrogator Drenn observed two such deliveries, on 3 054 816.M41 and on 5 084 816.M41.</p>
+<p>C.11 On each of the following days Ordinate Creel attended the Sibellus Mercantile Fiduciary on Tier 88 and deposited 4,200 thrones in an account held in his own name. The account&#39;s records were obtained on 6 070 816.M41 by warrant under my Rosette.<sup>6</sup> They show deposits of 4,200 thrones on or near the same day of each month for seven years and one month, rising from an initial 140 thrones in 809.M41. The deposits are recorded by the Fiduciary&#39;s clerk as &quot;Ordinate&#39;s salary, supplementary.&quot; An Ordinate Senioris has no supplementary salary.</p>
+<p>C.12 Interrogator Drenn kept Ordinate Creel under observation for twenty-two days in the upper spire. His habits were regular. He rose at the fifth hour, attended the Bureau from the sixth hour to the eighteenth, took his midday meal at the same table in the Ordinates&#39; refectory, and attended the Shrine of the Emperor&#39;s Accounting on Emperor&#39;s Day. He spoke to no one of interest. He was seen to purchase a groxhide coat, a quantity of offworld amasec, and a portrait of himself in oils.</p>
+<p>C.13 Gallant Court was searched on 1 091 816.M41 while Ordinate Creel was at the Bureau. The search found a cellar of 140 bottles of amasec, an inventory of furnishings acquired since 812.M41 valued at about 61,000 thrones, and a leather-bound pocket book. The pocket book recorded, in Ordinate Creel&#39;s own hand, a monthly entry of the form &quot;B6 — recd — 4,200,&quot; and a running total. The pocket book was found in the drawer of the writing-desk, unlocked, beneath a prayer-card.</p>
+<p>C.14 By 7 088 816.M41 the course of the rations and of the payment had been traced in full. No evidence was found of any belief, rite, text or contact of a heretical kind, then or later.</p>
+<h2 id="part-d-depositions-of-witnesses">Part D — Depositions of witnesses</h2>
+<p>D.1 Nine witnesses were examined. Each was sworn on the Lectitio Divinitatus to tell the truth and to keep secret what passed. Each was asked whether they knew or supposed the reason for their summons. Each deposition closed with the witness&#39;s statement that it was not made out of malice, and with the injunction to secrecy. These formulae are not repeated below. Full transcripts are at E-21 to E-29. Witnesses named in full also hold a cipher in the register: Clerk-Minoris Vash is W-1, Ordinate Minoris Rusk is W-3, the leader of the Brass Sixes is W-8 and Sister Calvo is W-9.</p>
+<p>D.2 <strong>Clerk-Minoris Petronella Vash</strong>, examined at the Lantern on the second day of the year eight hundred and sixteen, in the presence of Interrogator Drenn. Questioned whether she knew the reason for her summons, she said she supposed it concerned her timekeeping, which had been poor in the winter owing to the lifts. Questioned on Form 12-Q, she gave an account agreeing in every particular with her workings. Questioned why she had not pressed the matter when the Form was returned, she said that it had been resolved by an Ordinate Senioris, and that she had assumed he knew better. She asked whether she would lose her desk. She was told she would not. She was remanded to her duties.</p>
+<p>D.3 <strong>W-2</strong>, examined on the sixth day of the year eight hundred and sixteen. W-2 confirmed the copy and the note described at A.9 and A.10. W-2 asked that the Ordo consider an increase in W-2&#39;s monthly payment, which has been three thrones since 810.M41. The request is a matter for this office and is not put before the Cabal.</p>
+<p>D.4 <strong>Ordinate Minoris Tobiah Rusk</strong>, examined on the twenty-first day of the year eight hundred and sixteen. He confirmed his pilgrimage leave in 813.M41 and that he had left his seal with Ordinate Creel as Bureau practice requires. Shown the 19 Forms sealed in his absence, he said that he had not sealed them, that he had never been to Sub-Hab Nine, and that he did not wish to go. He described Ordinate Creel as &quot;an ordinary superior, a little vain.&quot; Interrogator Drenn assessed him as truthful.</p>
+<p>D.5 <strong>W-4</strong>, keeper of the Bureau&#39;s lower archive, examined on the twenty-fifth day of the year eight hundred and sixteen. W-4 confirmed that Ordinate Creel came to the lower archive in person about once a month, which no other Ordinate Senioris did, and that he took Forms 7-C away to his office for sealing and returned them himself. W-4 had thought this showed diligence. W-4 confirmed receiving the consideration referred to at B.3, and was reminded that this is customary but irregular.</p>
+<p>D.6 <strong>W-5</strong>, dole-master of Dole Station Nine, examined under compulsion on the ninety-third day of the year eight hundred and sixteen. W-5 at first denied any knowledge of the sleds. Shown the pict-captures of PX-2, W-5 admitted that the Brass Sixes had paid W-5 sixty thrones a month since 809.M41 to leave the loading bay unbarred. W-5 said that the arrangement had been explained to W-5 by a man from the Bureau, &quot;very upright, well-spoken, in a good coat.&quot; Shown a pict of Ordinate Creel, W-5 identified him. W-5 was remanded to the cells of the Lantern.</p>
+<p>D.7 <strong>W-6</strong>, a courier of the Brass Sixes, aged about seventeen, examined under compulsion on the ninety-third day. W-6 confirmed carrying the satchel to Gallant Court each month for two years, and that a different courier had done so before him. W-6 did not know what the satchel held and had not looked, because the leader of the Brass Sixes had told him what would happen if he did. W-6 asked whether he would be returned to the Sump. The question was passed to the Arbites (G.4).</p>
+<p>D.8 <strong>W-7</strong>, hab-steward of Gallant Court, examined on the ninety-fourth day. W-7 confirmed receiving the satchels and passing them unopened to Ordinate Creel. W-7 described the Ordinate&#39;s household as orderly and his habits as temperate, except as to amasec. W-7 stated that the Ordinate had once remarked, on receiving a satchel, that &quot;the dead are the only tithe-payers who never complain.&quot;</p>
+<p>D.9 <strong>The leader of the Brass Sixes</strong>, known as Hollow Jaq, was taken at S-14 on the ninety-second day by a detachment of Adeptus Arbites under my direction, after a short exchange of fire in which no Arbitrator was hurt. Examined on the ninety-sixth day, he confirmed the arrangement in substance. He stated that Ordinate Creel had approached the Brass Sixes in 809.M41 with the proposal, had fixed the price himself, and had &quot;been surprised how cheap he was.&quot; He stated that the Brass Sixes had considered the Ordinate &quot;soft, and a fool,&quot; and had kept him on because he was reliable. He knew of no religious or other purpose to the arrangement. He asked for amasec and was refused.</p>
+<p>D.10 <strong>Sister Hospitaller Ines Calvo</strong>, of the Order of the Lamp, examined on the ninety-eighth day, gave evidence as to the condition of the living population of Sub-Hab Nine. She stated that ration-brick prices in the district&#39;s markets had risen in each of the last five years and that she had recorded an increase in deaths from hunger among children and the old. Her figures are at E-29. I have not been able to establish how far that increase is owed to this matter, and do not assert that it is.</p>
+<h2 id="part-e-audiences-of-the-accused">Part E — Audiences of the accused</h2>
+<p>E.1 Ordinate Senioris Absalom Creel was arrested at his desk in the Bureau on 2 092 816.M41 at the ninth hour, by Interrogator Drenn and two of the Lantern guard. He did not resist. He asked to be allowed to finish the Form he was sealing, and was refused. He was taken to the Lantern and lodged in Holding Cell 2. Three audiences were held.</p>
+<p><strong>First Audience</strong></p>
+<p>E.2 At the Lantern, on the ninety-fifth day of the year eight hundred and sixteen, before Interrogator Drenn, the accused was brought from his cell and sworn to tell the truth and keep secrecy.</p>
+<p>E.3 Questioned on his name, age and office, he said he was Absalom Creel, aged 58, Ordinate Senioris of the Bureau of Provision and Allotment, Hive Sibellus. Questioned on his life, he said he was born on Tier 70 to a family of Administratum copyists, entered the Bureau at fourteen, and rose by examination. He had served the Bureau for 44 years and had been commended twice, in 790 and 804.M41, for punctuality. He was unmarried. He confessed monthly and could recite the Litany of Accurate Accounting, which he did when asked, without error.</p>
+<p>E.4 Questioned whether he knew or supposed the reason for his arrest, he said he supposed it was a misunderstanding concerning his deputy&#39;s seal. Admonished to confess, and told that the Ordo shows mercy to those who confess freely and justice to those who do not, he said he had nothing to confess. He was remanded to prison.</p>
+<p><strong>Second Audience</strong></p>
+<p>E.5 On the one hundred and second day, before the same, the accused was sworn as before. He was shown the Forms 7-C, the Reclamation receipts and the comparison prepared by AB-3. He said that errors occur in all census rolls, that the lower hive is badly kept, and that the Bureau of Reclamation is known to be careless.</p>
+<p>E.6 He was shown the Forms bearing the signature of Warden Toll dated after the warden&#39;s death. He said that the warden&#39;s widow may have continued his duties. Told that Warden Toll was unmarried, he did not answer.</p>
+<p>E.7 He was shown the entry for the resident aged 211 years and asked whether, in 44 years of service, he had known a man of the lower hive to live so long. He said that he had not personally read every entry. He was shown the entry for the dog. He did not answer. He was remanded to prison.</p>
+<p><strong>Third Audience</strong></p>
+<p>E.8 On the one hundred and eighteenth day, before Inquisitor Vaal and Interrogator Drenn, the accused was sworn as before. He was shown his pocket book and the records of the Sibellus Mercantile Fiduciary, and was told the substance of the depositions of W-5, W-6, W-7 and W-8, without their names.</p>
+<p>E.9 The accused then confessed. He said that in 809.M41 he had noticed that the Bureau of Reclamation never informed the Bureau of Provision of a death, and that a dead man&#39;s entry therefore continued until it lapsed. He had thought it a pity to let the entries lapse. He had renewed a few, and then more. He had approached the Brass Sixes because they were the gang he had heard of. He had signed the warden&#39;s name himself because the warden was &quot;difficult to find.&quot; He had used his deputy&#39;s seal because his own hand was tired.</p>
+<p>E.10 Questioned whether he had done this for any god, power or cause, he said he had not, and appeared surprised at the question. He said, as recorded by the Notary: &quot;I did not take bread from the living. The dead do not eat. I harmed nobody.&quot;</p>
+<p>E.11 The Inquisitor here asked the accused how many rations he supposed he had diverted. The accused did not know. The Inquisitor told him the figure computed at G.2, and told him what it would have fed. The Inquisitor then asked whether the accused had ever been to Sub-Hab Nine. The accused said he had not.</p>
+<p>E.12 The Notary records that the Inquisitor then spoke at length on the subject of waste. The Inquisitor&#39;s remarks are not material to the record and are omitted at the Inquisitor&#39;s direction.</p>
+<p>E.13 The accused asked whether, his confession being free, he could expect mercy. He was told that this was for the Inquisitor to decide. He was remanded to prison.</p>
+<p>Before me — Fell Abernathy, Scribe-Notary.</p>
+<h2 id="part-f-accusation-qualification-sentence-and-execution">Part F — Accusation, qualification, sentence and execution</h2>
+<p>F.1 On the one hundred and twenty-sixth day of the year eight hundred and sixteen, Interrogator Drenn, acting as accuser under my Rosette, presented her accusation in the following articles.</p>
+<p>1st. That the accused, being an officer of the Emperor&#39;s Administratum, did between 809 and 816.M41 cause to be renewed 12,006 census entries for persons he knew to be dead or absent.</p>
+<p>2nd. That he did forge the hand of Warden Hiram Toll, deceased, upon those entries.</p>
+<p>3rd. That he did misuse the seal of Ordinate Minoris Tobiah Rusk in that Ordinate&#39;s absence.</p>
+<p>4th. That he did by these means divert the Emperor&#39;s tithe-provision to the gang known as the Brass Sixes, and receive payment for it.</p>
+<p>5th. That he did direct the sample drawn by the Bureau&#39;s Audit Section so as to conceal the same.</p>
+<p>The Interrogator swore that the accusation was not made out of malice.</p>
+<p>F.2 The accused was given as counsel Advocate Lysander Pell of the Bureau&#39;s legal office, who swore to defend him faithfully. Advocate Pell entered a plea that the accused had held no heretical belief and that his offence was one of theft, properly for the Arbites. The accused answered each article by referring to his confession.</p>
+<p>F.3 The question of qualification was put to Sage-Assessor Mordecai Thale, Ordo Hereticus, who reported on the one hundred and thirty-third day. The Sage-Assessor found that the tithe is owed to the Emperor in His person, that to divert it is to deny Him what is His, and that the Decretals of the Calixian Synod hold such denial heretical whatever the intent of the one who denies. The Sage-Assessor noted that the accused&#39;s lack of any belief was not a defence and might be considered an aggravation, since he had not even the excuse of error.</p>
+<p>F.4 I gave sentence on the one hundred and forty-first day of the year eight hundred and sixteen. I found all five articles proved. I found the accused guilty of heresy by theft from the Emperor. I sentenced him to death by las-fire, and to the forfeit of all his goods to the Ordo. The accused heard the sentence standing. He asked that his portrait be given to his sister. The request was refused, the portrait being among his goods.</p>
+<p>F.5 The sentence was carried out at the execution yard of the Lantern on the one hundred and fifty-first day of the year eight hundred and sixteen, at the sixth hour, by a detail of four of the Lantern guard under Sergeant Okafor. A confessor of the Ministorum attended. The accused made no statement. Death was certified by the Lantern&#39;s medicae at the sixth hour and four minutes.</p>
+<p>F.6 The body was delivered to the Bureau of Reclamation on the same day and receipted under number R-816-04412. On my direction, Clerk-Minoris Vash struck the accused&#39;s name from the census roll of Tier 88 the following morning. AB-3 notes that this was the first entry in the matter to be correctly recorded.</p>
+<p>Before me — Fell Abernathy, Scribe-Notary.</p>
+<h2 id="part-g-findings-losses-and-recommendations">Part G — Findings, losses and recommendations</h2>
+<p>G.1 I find that the diversion was the work of Ordinate Creel alone within the Bureau, assisted outside it by W-5 and the Brass Sixes. I find no heretical belief, cult or outside direction. I find that it continued for seven years because no one compared two rolls kept in the same building.</p>
+<p>G.2 Loss to the tithe, computed by AB-3 from the lift manifests for 809.M41 to 2 092 816.M41 (2,607 days): 16,171,221 ration-bricks and the same number of water chits, or about 64.7 million litres. Payments to the accused: 217,300 thrones, of which 147,300 were recovered.</p>
+<p>G.3 The Cabal is not asked to act on this matter. Its further conduct lies with the Adeptus Arbites and the Administratum. On the one hundred and fifty-third day of the year eight hundred and sixteen I sent each of them the notices below, under my seal. Copies are at E-30 and E-31. They are recorded here so that the Cabal knows what was passed on and to whom. Whether they are acted on is for those bodies, not for this office.</p>
+<p>G.4 To the Adeptus Arbites, Precinct-Fortress Sibellus:</p>
+<ol><li><p>That the gang known as the Brass Sixes be pursued, and the warehouse at S-14 closed.</p></li><li><p>That W-5 be tried for the taking of bribes.</p></li><li><p>That W-6, in view of his age and his candour, be considered for the Schola Progenium at Tier 30 rather than returned to the Sump.</p></li></ol>
+<p>G.5 To the Prefectus of the Bureau of Provision and Allotment and the Prefectus of the Bureau of Reclamation, Hive Sibellus:</p>
+<ol><li><p>That the two Bureaus compare their rolls for every district each quarter.</p></li><li><p>That the census rolls of all 212 districts of the Sibellus lower hive be audited against Reclamation receipts. AB-3 estimates forty days per district with one servitor.</p></li><li><p>That the Audit Section&#39;s samples no longer be drawn by the office under audit.</p></li><li><p>That the work of Clerk-Minoris Vash in this matter be entered on her record.</p></li></ol>
+<p>Hesper Vaal, Inquisitor. Before me — Fell Abernathy, Scribe-Notary.</p>
+<h2 id="annex-1-chronology">Annex 1 — Chronology</h2>
+<ol><li><p>3 140 798.M41 — Hab-Stack Kappa-9 collapses.</p></li><li><p>809.M41 — The accused approaches the Brass Sixes. First false renewals.</p></li><li><p>2 077 811.M41 — Death of Warden Hiram Toll.</p></li><li><p>813.M41 — Bureau Audit Section passes Sub-Hab Nine. Ordinate Rusk on pilgrimage.</p></li><li><p>2 291 815.M41 — Clerk-Minoris Vash raises Form 12-Q.</p></li><li><p>3 294 815.M41 — Form 12-Q returned &quot;resolved.&quot; W-2 notes it.</p></li><li><p>5 300 815.M41 — Provisional file opened.</p></li><li><p>4 012 816.M41 — Preliminary enquiries close. 12,006 false entries established.</p></li><li><p>5 015 816.M41 — Acolytes enter Sub-Hab Nine.</p></li><li><p>1 091 816.M41 — Gallant Court searched.</p></li><li><p>2 092 816.M41 — Arrest of the accused and of Hollow Jaq.</p></li><li><p>1 118 816.M41 — Third Audience. Confession.</p></li><li><p>3 141 816.M41 — Sentence.</p></li><li><p>1 151 816.M41 — Execution.</p></li></ol>
+<h2 id="annex-2-register-of-evidence">Annex 2 — Register of evidence</h2>
+<p>E-03 Reconciliation Workings, Desk 41. E-07 Comparison of Census Roll and Reclamation Receipts. E-08 Forms 7-C, Sub-Hab Nine, 12,006 items, in four cabinets. E-09 Seal Register, Bureau of Provision and Allotment. E-14 Observation Logs of Acolytes Merrow and Dask. E-15 Pict-captures of PX-2. E-18 Account records, Sibellus Mercantile Fiduciary. E-19 Pocket book of the accused, with prayer-card. E-20 Portrait of the accused, in oils, 1.2 metres by 0.9. E-21 to E-29 Transcripts of depositions. E-30 Notice to the Adeptus Arbites. E-31 Notice to the Prefecti of the Bureaus of Provision and Reclamation.</p>
+<h2 id="annex-3-glossary">Annex 3 — Glossary</h2>
+<p>AB-3 — collation servitor of the Lantern. Form 7-C — Attestation of Continued Residence. Form 12-Q — Query of Unreconciled Allotment. Gallant Court — residential block, Tier 88. Lantern — the Ordo&#39;s safehouse in Hive Sibellus. PX-2 — servo-skull. S-14 — Sump market warehouse of the Brass Sixes. Standing Order 88 — Bureau rule on the tolerance between rations and water.</p>
+<p data-footnote="1873352411"><sup>1</sup> Evidence item E-03, Reconciliation Workings, Desk 41, third quarter 815.M41, folios 1–14.</p>
+<p data-footnote="638421803"><sup>2</sup> Deposition of W-2, 2 306 815.M41, paragraphs 9–11.</p>
+<p data-footnote="3187675679"><sup>3</sup> Evidence item E-07, Comparison of Census Roll and Reclamation Receipts, Sub-Hab Nine, 800–815.M41, prepared by AB-3; 1,212 folios.</p>
+<p data-footnote="1112239860"><sup>4</sup> Evidence item E-09, Seal Register, Bureau of Provision and Allotment, entries for 813.M41, folio 36.</p>
+<p data-footnote="56626134"><sup>5</sup> Evidence item E-14, Observation Logs of Acolytes Merrow and Dask, 5 015 to 7 088 816.M41; and E-15, pict-captures of PX-2, 2,940 frames.</p>
+<p data-footnote="2585165984"><sup>6</sup> Evidence item E-18, Account records, Sibellus Mercantile Fiduciary, account 0447-ABC-Creel, 809–816.M41.</p>
+</body>
+</html>
